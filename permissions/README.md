@@ -23,3 +23,5 @@
 - `10-mirror_permissions`: copies the permission mode of `olleh` to `hello`.
 
 - `11-directories_permissions`: adds execute permission to subdirectories without modifying regular files.
+
+- `12-directory_permissions`: creates a `my_dir` directory with `751` permissions in the working directory.
