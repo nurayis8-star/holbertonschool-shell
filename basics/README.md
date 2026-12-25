@@ -23,3 +23,5 @@
 - `11-lists`: lists all files including hidden ones in the current directory, parent directory, and /boot in long format.
 
 - `12-file_type`: prints the type of `/tmp/iamafile`.
+
+- `13-symbolic_link`: creates a symbolic link named `__ls__` pointing to `/bin/ls` in the current directory.
