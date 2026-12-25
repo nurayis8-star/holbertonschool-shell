@@ -31,3 +31,5 @@
 - 14-copy_html: copies .html files from the current directory to the parent directory only if missing or newer.
 
 - 15-lets_move: moves all files beginning with an uppercase letter to /tmp/u.
+
+- `16-16-clean_emacs`: removes all files ending with `~` in the current working directory.
