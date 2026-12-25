@@ -17,3 +17,5 @@
 - `7-everybody`: adds execute permission to owner, group, and others on `hello`.
 
 - `8-James_Bond`: sets permissions on `hello` to `007` (`-------rwx`).
+
+- `9-John_Doe`: sets mode of `hello` to `753` (`-rwxr-x-wx`).
