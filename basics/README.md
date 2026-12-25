@@ -27,3 +27,5 @@
 - `13-symbolic_link`: creates a symbolic link named `__ls__` pointing to `/bin/ls` in the current directory.
 
 - 13-symbolic_link: creates a symbolic link named __ls__ pointing to /bin/ls in the current directory.
+
+- 14-copy_html: copies .html files from the current directory to the parent directory only if missing or newer.
