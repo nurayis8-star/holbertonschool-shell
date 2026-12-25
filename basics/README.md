@@ -15,3 +15,5 @@
 - `7-movethatfile`: moves the file betty from /tmp/ to /tmp/my_first_directory/.
 
 - `8-firstdelete`: deletes the betty file inside /tmp/my_first_directory.
+
+- `9-firstdirdeletion`: deletes the my_first_directory inside /tmp.
