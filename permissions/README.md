@@ -25,3 +25,5 @@
 - `11-directories_permissions`: adds execute permission to subdirectories without modifying regular files.
 
 - `12-directory_permissions`: creates a `my_dir` directory with `751` permissions in the working directory.
+
+- `13-change_group`: changes the group owner of `hello` to `school`.
