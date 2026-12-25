@@ -17,3 +17,5 @@
 - `8-firstdelete`: deletes the betty file inside /tmp/my_first_directory.
 
 - `9-firstdirdeletion`: deletes the my_first_directory inside /tmp.
+
+- `10-back`: changes the working directory to the previous one.
