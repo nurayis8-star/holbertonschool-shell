@@ -9,3 +9,5 @@
 - `3-listfiles`: displays the current directory contents in a long format.
 
 - `4-listmorefiles`: displays current including hidden files in long format.
+
+- `6-firstdirectory`: creates a directory named my_first_directory in /tmp/.
