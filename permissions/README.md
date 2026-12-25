@@ -27,3 +27,5 @@
 - `12-directory_permissions`: creates a `my_dir` directory with `751` permissions in the working directory.
 
 - `13-change_group`: changes the group owner of `hello` to `school`.
+
+- `14-change_owner_and_group`: changes owner to `vincent` and group owner to `staff` for files and directories in the working directory.
