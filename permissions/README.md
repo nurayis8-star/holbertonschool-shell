@@ -21,3 +21,5 @@
 - `9-John_Doe`: sets mode of `hello` to `753` (`-rwxr-x-wx`).
 
 - `10-mirror_permissions`: copies the permission mode of `olleh` to `hello`.
+
+- `11-directories_permissions`: adds execute permission to subdirectories without modifying regular files.
