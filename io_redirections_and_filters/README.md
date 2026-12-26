@@ -14,3 +14,4 @@
 - `13-unique`: reads a list of words from standard input and prints only unique words sorted.
 - `14-findthatword`: displays lines containing `root` from `/etc/passwd`.
 - `15-countthatword`: counts lines containing `bin` in `/etc/passwd`.
+- `16-whatsnext`: displays lines containing `root` and 3 lines after them in `/etc/passwd`.
