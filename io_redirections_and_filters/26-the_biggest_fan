@@ -1,2 +1,2 @@
 #!/bin/bash
-tail -n +2 | cut -f 1 | sort --ignore-case | uniq -c | sort --ignore-case -nr 2> /dev/null | head -n 11 | rev | cut -d ' ' -f 1 | rev
+LC_ALL=C tail -n +2 | cut -f1 | LC_ALL=C sort -f | uniq -c | LC_ALL=C sort -f -nr | head -n 11 | rev | cut -d' ' -f1 | rev
