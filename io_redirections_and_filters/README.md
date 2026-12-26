@@ -11,3 +11,4 @@
 - `10-no_more_js`: deletes all regular `.js` files in the current directory and its subdirectories.
 - `11-directories`: counts the number of directories and subdirectories (including hidden ones) in the current directory.
 - `12-newest_files`: displays the 10 newest files in the current directory, one per line.
+- `13-unique`: reads a list of words from standard input and prints only unique words sorted.
