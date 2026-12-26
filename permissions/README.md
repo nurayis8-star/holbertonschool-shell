@@ -29,3 +29,5 @@
 - `13-change_group`: changes the group owner of `hello` to `school`.
 
 - `14-change_owner_and_group`: changes owner to `vincent` and group owner to `staff` for files and directories in the working directory.
+
+- `15-symbolic_link_permissions`: changes owner to `vincent` and group owner to `staff` for the symbolic link `_hello`.
