@@ -24,3 +24,4 @@
 - `23-empty_casks`: finds empty files and directories and prints only their names.
 - `24-gifs`: lists regular `.gif` files without extensions, sorted case-insensitively.
 - `25-acrostic`: decodes acrostics from standard input using the first letter of each line.
+26-the_biggest_fan: displays the 11 hosts with the most requests from a TSV log
