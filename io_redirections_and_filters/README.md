@@ -7,3 +7,4 @@
 - `6-third_line`: displays the third line of the file iacta.
 - `7-file`: creates a file with special characters containing Best School.
 - `8-cwd_state`: writes the output of `ls -la` into `ls_cwd_content`.
+- `9-duplicate_last_line`: duplicates the last line of `iacta`.
