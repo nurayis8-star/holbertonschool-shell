@@ -13,3 +13,4 @@
 - `12-newest_files`: displays the 10 newest files in the current directory, one per line.
 - `13-unique`: reads a list of words from standard input and prints only unique words sorted.
 - `14-findthatword`: displays lines containing `root` from `/etc/passwd`.
+- `15-countthatword`: counts lines containing `bin` in `/etc/passwd`.
