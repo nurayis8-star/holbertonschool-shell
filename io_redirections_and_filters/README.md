@@ -1,3 +1,3 @@
 # I/O Redirections and Filters
 
-- `0-hello_world`: prints `Hello, World` followed by a new line to standard output.
+- `2-hellofile`: displays the content of the /etc/passwd file.
