@@ -21,3 +21,4 @@
 - `20-hiago`: removes all `c` and `C` characters from standard input.
 - `21-reverse`: reverses each line from standard input.
 - `22-users_and_homes`: displays all users and their home directories from `/etc/passwd`, sorted by username.
+- `23-empty_casks`: finds empty files and directories and prints only their names.
