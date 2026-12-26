@@ -10,3 +10,4 @@
 - `9-duplicate_last_line`: duplicates the last line of `iacta`.
 - `10-no_more_js`: deletes all regular `.js` files in the current directory and its subdirectories.
 - `11-directories`: counts the number of directories and subdirectories (including hidden ones) in the current directory.
+- `12-newest_files`: displays the 10 newest files in the current directory, one per line.
